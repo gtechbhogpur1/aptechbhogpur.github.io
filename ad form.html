@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Institute Admission Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+        .form-container {
+            width: 500px;
+            background: #ffffff;
+            padding: 20px;
+            margin: 30px auto;
+            border-radius: 8px;
+            box-shadow: 0 0 10px #aaa;
+        }
+        .header {
+            text-align: center;
+        }
+        .header img {
+            width: 80px;
+            height: auto;
+        }
+        .header h1 {
+            margin: 10px 0 5px;
+            color: #007bff;
+        }
+        .header p {
+            font-size: 14px;
+            color: #555;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="submit"] {
+            background: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        input[type="submit"]:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-container">
+
+    <div class="header">
+        <img src="C:\Users\acer\Desktop\website\logo.png" alt="Institute Logo">
+        <h1>APTECH & SIFA INSTITUTE</h1>
+        <p>Computer • Fashion • Beautician • English Speaking</p>
+    </div>
+
+    <hr>
+
+    <form>
+        <label>Student Name</label>
+        <input type="text" required>
+
+        <label>Father's Name</label>
+        <input type="text">
+
+        <label>Date of Birth</label>
+        <input type="date">
+
+        <label>Gender</label>
+        <select>
+            <option>Select</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <label>Course Applied For</label>
+        <select>
+            <option>Select Course</option>
+            <option>Computer Software</option>
+            <option>Fashion Designing</option>
+            <option>Beautician Course</option>
+            <option>English Speaking</option>
+            <option>Tuition Classes</option>
+        </select>
+
+        <label>Mobile Number</label>
+        <input type="tel">
+
+        <label>Address</label>
+        <textarea rows="3"></textarea>
+
+        <input type="submit" value="Submit Admission Form">
+    </form>
+
+</div>
+
+</body>
+</html>
